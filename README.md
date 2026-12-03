@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Morteza Nabavi</h1>
 
 - 🏫  Backend Developer
-- 💻  I have experience on Python / PHP / C++ / JavaScript.
+- 💻  I have experience on Python.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mortezanabavi&label=Profile%20views&color=0e75b6&style=flat" alt="Morteza Nabavi" /> </p>
 
