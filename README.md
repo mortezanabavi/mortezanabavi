@@ -3,14 +3,6 @@
 - 🏫  Backend Developer
 - 💻  I have experience on Python / PHP / C++ / JavaScript.
 
-## My Website
-
-[Visit my website SocialGrow.ir](https://socialgrow.ir)
-
-[Visit my website softguide.ir](https://softguide.ir)
-
-<p align="left"> <img src="http://65.109.197.153/newBazdid.php" alt="" /> </p>
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mortezanabavi&label=Profile%20views&color=0e75b6&style=flat" alt="Morteza Nabavi" /> </p>
 
 <h3 align="left">Connect with me:</h3>
